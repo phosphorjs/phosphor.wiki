@@ -10,7 +10,7 @@
 2. Within a file, type definitions should come first.
 
 ## Flags
-1. More than 2 Boolean properties on a type should be turned into flags.
+1. More than 2 Boolean properties on a type should be turned into bit flags (see example below).
 
 ## Comments
 1. Use JSDoc-style comments for functions, interfaces, enums, and classes.
@@ -70,5 +70,46 @@ if (parent) {
   this._parent = null;
 } else if (this.isAttached) {
   this.detach(); 
+}
+```
+
+
+- Bit flags:
+
+```typescript
+export
+enum WidgetFlag {
+  /**
+   * The widget is attached to the DOM.
+   */
+  IsAttached = 0x1,
+}
+```
+
+```typescript
+export
+class Widget {
+  /**
+   * Test whether the given widget flag is set.
+   */
+  testFlag(flag: WidgetFlag): boolean {
+    return (this._wflags & flag) !== 0;
+  }
+
+  /**
+   * Set the given widget flag.
+   */
+  setFlag(flag: WidgetFlag): void {
+    this._wflags |= flag;
+  }
+
+  /**
+   * Clear the given widget flag.
+   */
+  clearFlag(flag: WidgetFlag): void {
+    this._wflags &= ~flag;
+  }
+
+  private _wflags = 0;
 }
 ```
