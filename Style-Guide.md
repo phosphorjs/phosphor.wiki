@@ -25,9 +25,9 @@
 7. Function and class signatures can exceed 80 chars; use 80 chars for all other lines.
 
 ## Classes
-1. Avoid public attributes - use setters/getters.
+1. Avoid public properties - use setters/getters.
 2. Do not use the `public` keyword for public methods - it is implied.
-3. Initialize all private variables to a sentinel value or `null`.  If a basic type is used, do not add a type specifier (e.g. `private _myCoolInt = 0;`).
+3. Initialize all private properties to a sentinel value or `null`.  If a basic type is used, do not add a type specifier (e.g. `private _myCoolInt = 0;`).
 4. Scope order should be:
   - Static
   - Public 
