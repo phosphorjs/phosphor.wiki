@@ -6,17 +6,17 @@
 5. Use camelCase for property names and local variables.
 6. Use "_" as a prefix for private properties.
 7. Use whole words in names when possible.
-8. User UPPERCASE for global constants.
+8. Use UPPERCASE for global constants.
 
 ## Types
-1. Do not export types/functions unless you need to share it across multiple components.
+1. Do not export types/functions unless you need to share them across multiple components.
 2. Within a file, type definitions should come first.
 
 ## Flags
 1. More than 2 Boolean properties on a type should be turned into flags.
 
 ## Comments
-1. Use JSDoc style comments for functions, interfaces, enums, and classes.
+1. Use JSDoc-style comments for functions, interfaces, enums, and classes.
 
 ## Style
 
