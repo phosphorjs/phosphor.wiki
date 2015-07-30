@@ -1,12 +1,9 @@
 ## Names
-1. Use PascalCase for type names.
-2. Use "I" as a prefix for interface names.
-3. Use PascalCase for enum values.
-4. Use camelCase for function names.
-5. Use camelCase for property names and local variables.
-6. Use "_" as a prefix for private properties.
-7. Use whole words in names when possible.
-8. Use UPPERCASE for global constants.
+1. Use PascalCase for type names and enum values.
+2. Use camelCase for function names, property names and local variables.
+3. Use UPPER_CASE for global constants.
+4. Use "_" as a prefix for private properties and "I" as a prefix for interface names.
+5. Use whole words in names when possible.
 
 ## Types
 1. Do not export types/functions unless you need to share them across multiple components.
