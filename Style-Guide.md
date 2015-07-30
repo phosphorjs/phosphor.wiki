@@ -31,11 +31,10 @@
   1. `for (var i = 0, n = str.length; i < 10; i++) { }`
   2. `if (x < 10) { }`
   3. `function f(x: number, y: string): void { }`
-6. Use a single declaration per variable statement <br />(i.e. use `var x = 1; var y = 2;` over `var x = 1, y = 2;`).
-7. `else` goes on the same line as the closing curly brace.
-8. Use two (2) spaces for tabs.
-9. The `export` keyword should be on its own line.
-10. Function declarations are allowed to wrap lines, but prefer 80 characters for other lines.
+6. `else` goes on the same line as the closing curly brace.
+7. Use two (2) spaces for tabs.
+8. The `export` keyword should be on its own line.
+9. Function declarations are allowed to wrap lines, but prefer 80 characters for other lines.
 
 ## Classes
 1. Avoid public attributes - use setters/getters.
