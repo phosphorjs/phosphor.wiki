@@ -28,14 +28,13 @@
 1. Avoid public attributes - use setters/getters.
 2. Do not use the `public` keyword for public methods - it is implied.
 3. Initialize all private variables to a sentinel value or `null`.  If a basic type is used, do not add a type specifier (e.g. `private _myCoolInt = 0;`).
-4. Order should be:
-  - Static members
-  - Static methods
-  - Public methods
-  - Protected methods
-  - Private methods
-  - Protected members
-  - Private members
+4. Scope order should be:
+  - Static
+  - Public 
+  - Protected
+  - Private
+5. Start with getters/setters in each scope, then methods.  Private properties go last.
+
 
 ## Examples
 - Interface declaration:
