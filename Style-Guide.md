@@ -33,7 +33,7 @@
   - Public 
   - Protected
   - Private
-5. Start with getters/setters in each scope, then methods.  Private properties go last.
+5. Start with getters/setters in each scope, then methods.  Protected and private properties go last.
 
 
 ## Examples
