@@ -5,7 +5,7 @@
 - Paste the output into the secure: field of `.travis.yml`.
 - Ensure Travis builds are turned on for the repo at travis.org
 - The decrypted GHTOKEN env var will be available for your travis scripts
-- Make sure you have a `gh-pages` branch on the target.  `git checkout -b gh-pages && git push <target> gh-pages`.
+- Make sure you have a `gh-pages` branch on the target.  `git checkout -b gh-pages && git push <remote-name> gh-pages`.
 https://help.github.com/articles/creating-an-access-token-for-command-line-use/
 http://docs.travis-ci.com/user/encryption-keys/
 https://github.com/phosphorjs/phosphor/blob/master/scripts/travis_after_success.sh
