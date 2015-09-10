@@ -19,7 +19,7 @@
 4. `else` goes on the same line as the closing curly brace.
 5. Use two (2) spaces for indentation.
 6. The `export` keyword should be on its own line.
-7. Function and class signatures may exceed 80 chars; use 80 chars for all other lines.
+7. Function and class signatures may exceed 80 chars; use a maximum of 80 chars for all other lines.
 
 ## Classes
 1. Avoid public properties - use setters/getters.
