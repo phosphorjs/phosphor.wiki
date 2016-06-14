@@ -34,7 +34,7 @@
   - `private`
 5. Start with getters/setters in each scope, then methods. Protected and private
    properties go last.
-6. Abstract methods go in the same order as they would in the implemented class.
+6. Abstract methods go in the same location as they would in the implemented class.
 
 ## Examples
 - Interface declaration:
