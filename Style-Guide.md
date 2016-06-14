@@ -24,7 +24,7 @@
 ## Classes
 1. Avoid public properties - use setters/getters.
 2. Do not use the `public` keyword for public members - it is implied by default.
-3. Initialize all private properties to a sentinel value or `null`, unless they 
+3. Initialize all private properties to an initial value or `null`, unless they 
    will be initialized in the constructor. If a basic type is used, do not add 
    a type specifier (e.g. `private _someValue = 0;`).
 4. Ordering of members within a class should be:
